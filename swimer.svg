@@ -1,0 +1,8 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="bg" x2=".8" y2="1"><stop stop-color="#422953"/><stop offset=".43" stop-color="#684682"/><stop offset="1" stop-color="#2a2a6a"/></linearGradient></defs>
+<rect width="100" height="100" fill="url(#bg)"/>
+<g fill="#ce9dff" opacity=".16"><rect width="99" height="13" y="12"/><rect width="99" height="23" y="48"/><rect width="99" height="13" y="81"/></g>
+<g fill="#ceb3e4" font-family="sans-serif" font-size="3.7"><text x="12" y="19">✦ swimer.</text><text x="7" y="37">Сообщения</text><text x="24" y="55">Пересылать аудио анонимно</text><text x="24" y="66">Показывать фото для всех</text><text x="12" y="78">Уведомления и звуки</text><text x="15" y="89">Выбрать оформление</text></g>
+<g fill="#9881ba"><rect x="12" y="51" width="7" height="7" rx="2"/><rect x="12" y="62" width="7" height="7" rx="2"/></g>
+<path stroke="#b48bce" opacity=".5" d="M3 42H30M24 60H100M15 8H82M23 95H70"/>
+</svg>
